@@ -18,7 +18,7 @@ socket.on("connect", () => {
 
 socket.on("price_changed", (gelenVeri) => {
     if (gelenVeri && gelenVeri.data) {
-        sonFiyatlar = gelenVeri.data;
+        sonFiyatlar = { ...sonFiyatlar, ...gelenVeri.data };
         sonGuncellemeSaati = new Date().toISOString();
     }
 });
