@@ -9,7 +9,7 @@ let sonFiyatlar = {};
 let sonGuncellemeSaati = "";
 
 const IZLENEN_KODLAR = [
-    "ALTIN",
+    "KULCEALTIN",
     "AYAR22",
     "CEYREK_YENI",
     "YARIM_YENI",
