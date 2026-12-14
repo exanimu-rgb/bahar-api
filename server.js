@@ -20,14 +20,15 @@ const IZLENEN_KODLAR = [
 const SOKET_HEDEF = "wss://hrmsocketonly.haremaltin.com";
 
 const socket = io(SOKET_HEDEF, {
-    transports: ["websocket", "polling"],
+    transports: ["websocket"],
     reconnection: true,
     reconnectionDelay: 2000,
     extraHeaders: {
-        "accept-language": "tr,en-US;q=0.9,en;q=0.8",
-        "cache-control": "no-cache",
-        "pragma": "no-cache",
-        "user-agent": "Mozilla/5.0"
+        "Origin": "https://www.haremaltin.com",
+        "Accept-Language": "tr,en-US;q=0.9,en;q=0.8",
+        "Cache-Control": "no-cache",
+        "Pragma": "no-cache",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
     }
 });
 
